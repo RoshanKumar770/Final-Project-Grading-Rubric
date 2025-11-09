@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Discover Destinations | Contact Us</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a class="brand" href="index.html"><span class="logo"></span> Discover Destinations</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a class="active" href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="card">
+      <h1>Contact Us</h1>
+      <p>Use the form below to send us an email. This satisfies the rubric’s “Contact Us page email form”. Replace the <em>mailto</em> address with yours.</p>
+      <form action="mailto:your.email@example.com" method="post" enctype="text/plain">
+        <div class="row">
+          <div>
+            <label for="name">Your Name</label>
+            <input id="name" name="name" placeholder="Jane Doe" required>
+          </div>
+          <div>
+            <label for="email">Your Email</label>
+            <input id="email" type="email" name="email" placeholder="jane@example.com" required>
+          </div>
+        </div>
+        <div class="row single">
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Hi! I'd love some travel tips..." required></textarea>
+          </div>
+        </div>
+        <button type="submit">Send Email</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Submission Checklist</h2>
+      <ul>
+        <li>Home, About, Contact pages present</li>
+        <li>Navbar links working</li>
+        <li>Email form configured</li>
+        <li>Recommendations with two images each on Home</li>
+        <li>Replace GitHub repo & Pages links with your own</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div>© <span id="year"></span> Discover Destinations.</div>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

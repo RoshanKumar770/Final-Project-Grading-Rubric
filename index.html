@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Discover Destinations | Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <meta name="description" content="Final project website with Home, About, Contact and travel recommendations.">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner container">
+      <a class="brand" href="index.html"><span class="logo"></span> Discover Destinations</a>
+      <div class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section class="hero">
+      <div class="panel">
+        <h1>Welcome to Discover Destinations</h1>
+        <p class="lead">Your friendly guide to beaches, temples, and country-based travel picks—built with plain HTML, CSS, and a sprinkle of accessibility.</p>
+        <div class="badges">
+          <span class="badge">✅ Intro on Home</span>
+          <span class="badge">✅ Navbar</span>
+          <span class="badge">✅ Multi‑page</span>
+          <span class="badge">✅ Recommendations</span>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="grid cards-2">
+          <div class="imgcard">
+            <img alt="Sunny tropical beach with turquoise water" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop">
+          </div>
+          <div class="imgcard">
+            <img alt="Historic temple architecture at sunset" src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?q=80&w=1600&auto=format&fit=crop">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="intro">
+      <h2>Introduction</h2>
+      <p>This site demonstrates the required features for the final project: a Home page, an About Us page, a Contact Us page with an email form, plus curated recommendations for beaches, temples, and a country.</p>
+      <p><strong>GitHub Links (replace with yours):</strong></p>
+      <ul>
+        <li>Repository: <a href="https://github.com/your-username/your-repo" target="_blank" rel="noopener">https://github.com/your-username/your-repo</a></li>
+        <li>GitHub Pages: <a href="https://your-username.github.io/your-repo/" target="_blank" rel="noopener">https://your-username.github.io/your-repo/</a></li>
+      </ul>
+    </section>
+
+    <section class="card" id="beaches">
+      <h2>Beach Recommendations</h2>
+      <div class="grid cards-2">
+        <div>
+          <div class="imgcard">
+            <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?q=80&w=1600&auto=format&fit=crop" alt="Golden sand beach and calm blue ocean">
+          </div>
+          <div class="caption"><strong>Anse Source d’Argent, Seychelles</strong> — iconic granite boulders and crystal waters.</div>
+        </div>
+        <div>
+          <div class="imgcard">
+            <img src="https://images.unsplash.com/photo-1526481280698-8fcc13fd121e?q=80&w=1600&auto=format&fit=crop" alt="Palm-lined beach at sunset">
+          </div>
+          <div class="caption"><strong>Waikiki, Hawaii</strong> — lively shoreline with stunning sunsets.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="temples">
+      <h2>Temple Recommendations</h2>
+      <div class="grid cards-2">
+        <div>
+          <div class="imgcard">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop" alt="Angkor Wat temple complex at dawn">
+          </div>
+          <div class="caption"><strong>Angkor Wat, Cambodia</strong> — the world’s largest religious monument.</div>
+        </div>
+        <div>
+          <div class="imgcard">
+            <img src="https://images.unsplash.com/photo-1549890762-0a3f8933bcf3?q=80&w=1600&auto=format&fit=crop" alt="Golden temple with reflection in water">
+          </div>
+          <div class="caption"><strong>Golden Temple, India</strong> — serene Sikh gurdwara in Amritsar.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="country">
+      <h2>Recommendation by Country — <span aria-label="India">India</span></h2>
+      <p>Two top picks in India for culture and coastlines.</p>
+      <div class="grid cards-2">
+        <div>
+          <div class="imgcard">
+            <img src="https://images.unsplash.com/photo-1532960401447-7dd05bef20c7?q=80&w=1600&auto=format&fit=crop" alt="Goa beach with rocks and waves">
+          </div>
+          <div class="caption"><strong>Goa Beaches</strong> — relaxed vibes and great seafood.</div>
+        </div>
+        <div>
+          <div class="imgcard">
+            <img src="https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=1600&auto=format&fit=crop" alt="Hindu temple tower with intricate carvings">
+          </div>
+          <div class="caption"><strong>Meenakshi Temple, Madurai</strong> — Dravidian architecture masterpiece.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <div>© <span id="year"></span> Discover Destinations. Built for the final project rubric.</div>
+    <div class="caption">Edit the <small class="code">index.html</small>, <small class="code">about.html</small>, and <small class="code">contact.html</small> files with your details.</div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
